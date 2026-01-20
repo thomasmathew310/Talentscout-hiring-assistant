@@ -1,4 +1,4 @@
-# TalentScout Hiring Assistant 🤖 (AI/ML Intern Assignment)
+# TalentScout Hiring Assistant 🤖 
 
 An intelligent Hiring Assistant chatbot for **TalentScout** (fictional recruitment agency) that performs **initial candidate screening** through a clean Streamlit chat UI. It collects candidate details, normalizes the declared tech stack, generates **stack-specific technical screening questions** using an LLM (Groq), captures candidate responses, and produces an **anonymized screening report** for recruiter review.
 
